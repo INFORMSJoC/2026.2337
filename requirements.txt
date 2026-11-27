@@ -1,0 +1,8 @@
+# Direct dependencies for the experiment and analysis scripts.
+# Versions used to validate the analysis scripts with Python 3.12.
+numpy==2.4.2
+pandas==3.0.2
+matplotlib==3.10.8
+seaborn==0.13.2
+natsort==8.4.0
+scipy==1.17.1
