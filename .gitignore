@@ -1,0 +1,22 @@
+# Local build products
+/source/RECORD
+*.o
+
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.cache/
+
+# New measurements and generated ablation binaries
+/results/new_runs/
+/results/feature_ablation_knap/
+
+# Local editor and agent state
+.vscode/
+.idea/
+.agents
+.codex
+.aws
+.DS_Store
